@@ -1,0 +1,17 @@
+ASP-net Core Web API CRUD Tutorial โดยใช้ .NET 8 GR(เดาว่า ย่อมาจาก Generation) ทดสอบโดยใช้ Swagger
+เปิด Mocrosoft Visual Studio 2022
+create new project
+select ASP-net Core Web API
+choose .NET 8 (Long term support)
+then create new folder name Models
+ Add Class in folder Models name Book
+  เพิ่มตัวแปร public(Id, Title, Description, Autor, Year, Date)
+
+เพื่อให้ง่ายเราจะไม่ได้ใช้ database จริง แต่จะ list ในหน่อยความจำแทนในการจัดเก็บหนังสือ
+
+สร้าง Empty Controller (Add -> Conrolller -> Empty Controller)
+ สร้าง get all, get by id
+ สร้าง post
+ สร้าง put
+ สร้าง delete
+กดรัน https แล้วทอสอบโดยใช้ Swagger
